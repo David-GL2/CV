@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>David Gómez - CV & Portfolio</title>
+    <meta name="description" content="Estudiante de 2º de DAM en el IES Serpis, con experiencia previa en laboratorio. Busco prácticas (FCT) en Valencia." />
+    <meta property="og:title" content="David Gómez López - CV & Portfolio" />
+    <meta property="og:description" content="Estudiante de DAM buscando prácticas (FCT) en Valencia. Proyectos con Flutter, Python y RAG." />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="container">
+        <!-- CABECERA -->
+        <header class="header">
+            <img src="perfil.jpg" alt="David Gómez" class="avatar" width="120" height="120" />
+            <div class="header-text">
+                <h1>David Gómez López</h1>
+                <p class="subtitle">
+                    <strong>Estudiante de 2º de DAM (IES Serpis) | Buscando prácticas (FCT)</strong><br />
+                    Técnico Superior en Laboratorio Clínico y Biomédico | Análisis Químico y Control de Calidad
+                </p>
+                <div class="cv-links">
+                    <a href="cv-informatica.pdf" download="David_Gomez_CV_Informatica.pdf" class="btn-small btn-dark">📄 CV IT</a>
+                    <a href="cv-laboratorio.pdf" download="David_Gomez_CV_Laboratorio.pdf" class="btn-small">🔬 CV Lab</a>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <!-- SOBRE MÍ -->
+            <section class="about">
+                <h2>Sobre mí</h2>
+                <p>
+                    Estudiante de 2º de DAM en el IES SERPIS con experiencia previa como técnico superior de laboratorio. Persona responsable, metódica, fiable y ordenada, de carácter tranquilo. Trabajo bien en equipo o en solitario, con una comunicación clara y activa.
+                </p>
+                <p>
+                    Busco prácticas laborales en Valencia ciudad que permitan desarrollarme profesionalmente. Estoy abierto a explorar cualquier sector dentro de IT.
+                </p>
+            </section>
+
+            <!-- CONTACTO -->
+            <div class="contact">
+                <a href="https://www.linkedin.com/in/david-g%C3%B3mez-l%C3%B3pez-416782242/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="mailto:david.gomez.lopez2@gmail.com">Email</a>
+                <a href="https://github.com/David-GL2" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="tel:+34688955008">📱 688 955 008 (WhatsApp)</a>
+                <span class="location">📍 Valencia</span>
+            </div>
+            <hr />
+
+            <!-- TECNOLOGÍAS -->
+            <section>
+                <h2>Tecnologías cursadas</h2>
+                <ul class="tech-list">
+                    <li><strong>Programación:</strong> Java, Kotlin, Flutter + Dart.</li>
+                    <li><strong>Bases de datos:</strong> SQL, MySQL, MySQL Workbench, MongoDB, JDBC, JPA, Spring, Firebase.</li>
+                    <li><strong>Desarrollo móvil:</strong> Android Studio, Flutter.</li>
+                    <li><strong>Frontend/Web:</strong> HTML, CSS, XML, XSL.</li>
+                    <li><strong>Sistemas y herramientas:</strong> Linux, Windows, Git, ODOO (SGE), gestión de procesos en Java.</li>
+                    <li><strong>Metodologías y procesos:</strong> Ciclo de vida del software (análisis, diseño, implementación, pruebas, despliegue y mantenimiento).</li>
+                </ul>
+            </section>
+
+            <hr />
+
+            <!-- PROYECTOS -->
+            <section>
+                <h2>Proyectos personales</h2>
+                <p class="intro">
+                    Proyectos para aprender, explorar las posibilidades de la IA, probar arquitecturas en la nube
+                    y vivir el proceso de publicar una app. Si te interesa ver el código o una demo de alguno, escríbeme.
+                </p>
+
+                <article class="project featured">
+                    <h3>BioenergeticsBase <span class="badge">Último proyecto</span></h3>
+                    <p>
+                        Chatbot RAG sobre nutrición y las teorías bioenergéticas de Ray Peat y otros autores. Consta de una base de datos propia de 500+ documentos, con una búsqueda híbrida (vectorial + texto) que responde citando las fuentes.
+                    </p>
+                    <p class="stack"><strong>Stack:</strong> Python, FastAPI, PostgreSQL + pgvector, Voyage AI, DeepSeek, Docker, Caddy, AWS Lightsail.</p>
+                    <div class="project-links">
+                        <a href="https://www.bioenergeticsbase.com" target="_blank" rel="noopener noreferrer" class="btn-small">🌐 Visitar web</a>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <h3>Faunex <span class="badge badge-muted">Colaborador</span></h3>
+                    <p>
+                        App de inteligencia ciudadana sobre naturaleza y fauna, con un juego de estrategia por turnos que se juega en el navegador.
+                        Colaboro en producto, tecnología, diseño y testing.
+                    </p>
+                    <div class="project-links">
+                        <a href="https://faunex.es/" target="_blank" rel="noopener noreferrer" class="btn-small">🌐 Visitar web</a>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <h3>GesTa</h3>
+                    <p>
+                        Gestor de tareas minimalista para Windows y Android, con versión offline (datos locales) y online (sincronización).
+                        Disponible en la Microsoft Store y como APK.
+                    </p>
+                    <p class="stack"><strong>Stack:</strong> Flutter, Dart, Provider, Firebase, Hive/JSON.</p>
+                    <div class="project-links">
+                        <a href="https://david-gl2.github.io/gesta-releases/" target="_blank" rel="noopener noreferrer" class="btn-small">🌐 Visitar web</a>
+                        <a href="https://github.com/David-GL2/gesta-releases" target="_blank" rel="noopener noreferrer" class="btn-small btn-github">💻 GitHub</a>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <h3>CineMatrix</h3>
+                    <p>
+                        Biblioteca multimedia para Windows: escanea una carpeta o disco, identifica cada película por el nombre del archivo
+                        y obtiene datos y portadas de TMDB. La biblioteca funciona sin el disco conectado. Disponible en la Microsoft Store.
+                    </p>
+                    <p class="stack"><strong>Stack:</strong> Flutter, Dart, TMDB API, JSON.</p>
+                    <div class="project-links">
+                        <a href="https://david-gl2.github.io/CineMatrix/" target="_blank" rel="noopener noreferrer" class="btn-small">🌐 Visitar web</a>
+                    </div>
+                </article>
+
+                <article class="project project-old">
+                    <h3>RustBot <span class="badge badge-muted">Descontinuado</span></h3>
+                    <p>
+                        Mi primer chatbot RAG. Consistía en un asistente virtual centrado en el contenido de un youtuber, utilizando las transcripciones de sus vídeos y otros materiales para generar las respuestas. El bot estaba modulado para hablar como él e intentar emular un servicio real, utilizando una arquitectura híbrida nube + local (modelo ejecutado en GPU propia).
+                    </p>
+                    <p class="stack"><strong>Stack:</strong> Python, FastAPI, MongoDB Atlas Vector Search, Ollama, Render, Tailscale.</p>
+                    <div class="project-links">
+                        <a href="https://github.com/David-GL2/RustBot_Chat" target="_blank" rel="noopener noreferrer" class="btn-small btn-github">💻 GitHub</a>
+                    </div>
+                </article>
+            </section>
+
+            <hr />
+
+            <!-- EXPERIENCIA PROFESIONAL -->
+            <section>
+                <h2>Experiencia profesional</h2>
+                <ul class="experience-list">
+                    <li><strong>Técnico de laboratorio y auxiliar de invernadero</strong> | ValGenetics (2023 - 2025)</li>
+                    <li><strong>Técnico analista de microbiología</strong> | Jecma (2022 - 2023)</li>
+                    <li><strong>Técnico de control de calidad (prácticas)</strong> | Ercros S.A (2022)</li>
+                    <li><strong>Agente de atención al cliente y back office</strong> | Euroapuestas Online (2018 - 2019)</li>
+                    <li><strong>Técnico de laboratorio (prácticas)</strong> | Biobanco Hospital La Fe (2017 - 2018)</li>
+                </ul>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>
